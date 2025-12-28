@@ -6,22 +6,26 @@ const audiences = [
   {
     icon: RefreshCw,
     title: "Nivelación escolar",
-    description: "Para estudiantes que necesitan reforzar temas y ponerse al día con su grado.",
+    description:
+      "Para estudiantes que necesitan reforzar temas y ponerse al día con su grado.",
   },
   {
     icon: Brain,
     title: "Aprender desde cero",
-    description: "Para niños que están comenzando y quieren bases sólidas en matemáticas y comunicación.",
+    description:
+      "Para niños que están comenzando y quieren bases sólidas en matemáticas y comunicación.",
   },
   {
     icon: BookOpen,
     title: "Refuerzo continuo",
-    description: "Para estudiantes que quieren mantener y mejorar su rendimiento académico.",
+    description:
+      "Para estudiantes que quieren mantener y mejorar su rendimiento académico.",
   },
   {
     icon: GraduationCap,
     title: "Preparación para exámenes",
-    description: "Para niños que necesitan prepararse para evaluaciones importantes.",
+    description:
+      "Para niños que necesitan prepararse para evaluaciones importantes.",
   },
 ];
 
@@ -34,15 +38,18 @@ const TargetAudienceSection = () => {
             ¿Para quién son nuestras clases?
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Clases diseñadas especialmente para estudiantes de primaria (7 a 12 años) 
-            que buscan mejorar en Matemáticas y Comunicación.
+            Clases diseñadas especialmente para estudiantes de primaria (7 a 12
+            años) que buscan mejorar en Matemáticas y Comunicación.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-8 items-center">
           <div className="grid sm:grid-cols-2 gap-4">
             {audiences.map((audience, index) => (
-              <Card key={index} className="bg-background border-border hover:shadow-lg transition-shadow">
+              <Card
+                key={index}
+                className="bg-background border-border hover:shadow-lg transition-shadow"
+              >
                 <CardContent className="p-6">
                   <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
                     <audience.icon className="w-6 h-6 text-primary" />
@@ -59,7 +66,7 @@ const TargetAudienceSection = () => {
           </div>
           <div className="flex justify-center">
             <img
-              src={studentLearning}
+              src="/images/robot-mo.webp"
               alt="Estudiante aprendiendo con laptop"
               className="w-full max-w-md h-auto"
             />

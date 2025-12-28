@@ -16,11 +16,12 @@ const Header = () => {
     <header className="fixed top-0 left-0 right-0 z-50 bg-[hsl(195_80%_94%/0.95)] backdrop-blur-sm border-b border-[hsl(189_50%_70%)]">
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
-          <a
-            href="#inicio"
-            className="text-2xl font-bold text-[hsl(199_100%_36%)]"
-          >
-            Academia M.O.
+          <a href="#inicio" className="block">
+            <img
+              src="/logo.webp"
+              alt="Academia M.O."
+              className="h-20 w-auto object-contain"
+            />
           </a>
 
           {/* Desktop Navigation */}

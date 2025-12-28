@@ -4,7 +4,10 @@ import heroIllustration from "@/assets/hero-illustration.png";
 
 const HeroSection = () => {
   return (
-    <section id="inicio" className="pt-24 pb-16 md:pt-32 md:pb-24 bg-background">
+    <section
+      id="inicio"
+      className="pt-24 pb-16 md:pt-32 md:pb-24 bg-background"
+    >
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="order-2 md:order-1">
@@ -12,9 +15,8 @@ const HeroSection = () => {
               📚 Clases virtuales para primaria
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
-              Tu hijo aprende{" "}
-              <span className="text-primary">Matemáticas</span> y{" "}
-              <span className="text-primary">Comunicación</span> de forma
+              Tu hijo aprende <span className="text-primary">Matemáticas</span>{" "}
+              y <span className="text-primary">Comunicación</span> de forma
               divertida
             </h1>
             <p className="text-lg text-muted-foreground mb-8 max-w-lg">
@@ -25,7 +27,12 @@ const HeroSection = () => {
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
                 size="lg"
-                onClick={() => window.open("https://wa.me/51994237337?text=Hola,%20me%20interesa%20información%20sobre%20las%20clases%20de%20Academia%20M.O.", "_blank")}
+                onClick={() =>
+                  window.open(
+                    "https://wa.me/51994237337?text=Hola,%20me%20interesa%20información%20sobre%20las%20clases%20de%20Academia%20M.O.",
+                    "_blank"
+                  )
+                }
                 className="bg-primary hover:bg-primary/90 text-primary-foreground gap-2 text-lg px-8"
               >
                 <MessageCircle size={20} />
@@ -34,7 +41,11 @@ const HeroSection = () => {
               <Button
                 size="lg"
                 variant="outline"
-                onClick={() => document.querySelector("#metodologia")?.scrollIntoView({ behavior: "smooth" })}
+                onClick={() =>
+                  document
+                    .querySelector("#metodologia")
+                    ?.scrollIntoView({ behavior: "smooth" })
+                }
                 className="gap-2 text-lg border-primary text-primary hover:bg-primary/10"
               >
                 <Play size={20} />
@@ -54,7 +65,7 @@ const HeroSection = () => {
           </div>
           <div className="order-1 md:order-2">
             <img
-              src={heroIllustration}
+              src="/images/hero-illustration.webp"
               alt="Profesor enseñando matemáticas a niños de forma virtual"
               className="w-full h-auto rounded-2xl shadow-xl"
             />

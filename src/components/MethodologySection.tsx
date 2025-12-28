@@ -5,22 +5,26 @@ const steps = [
   {
     number: "01",
     title: "Diagnóstico inicial",
-    description: "Evaluamos el nivel actual de tu hijo para crear un plan de estudio personalizado.",
+    description:
+      "Evaluamos el nivel actual de tu hijo para crear un plan de estudio personalizado.",
   },
   {
     number: "02",
     title: "Clases estructuradas",
-    description: "Cada clase sigue un orden lógico: repaso, nuevo tema, ejercicios y práctica.",
+    description:
+      "Cada clase sigue un orden lógico: repaso, nuevo tema, ejercicios y práctica.",
   },
   {
     number: "03",
     title: "Práctica guiada",
-    description: "Resolvemos ejercicios juntos paso a paso hasta que el estudiante domine el tema.",
+    description:
+      "Resolvemos ejercicios juntos paso a paso hasta que el estudiante domine el tema.",
   },
   {
     number: "04",
     title: "Evaluación continua",
-    description: "Tests rápidos y evaluaciones para medir el progreso y ajustar el plan de estudio.",
+    description:
+      "Tests rápidos y evaluaciones para medir el progreso y ajustar el plan de estudio.",
   },
 ];
 
@@ -33,8 +37,8 @@ const MethodologySection = () => {
             Nuestra metodología
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Un proceso de aprendizaje diseñado para que tu hijo entienda de verdad, 
-            no solo memorice para el examen.
+            Un proceso de aprendizaje diseñado para que tu hijo entienda de
+            verdad, no solo memorice para el examen.
           </p>
         </div>
 
@@ -67,7 +71,7 @@ const MethodologySection = () => {
               <img
                 src={mathIllustration}
                 alt="Ilustración de matemáticas"
-                className="w-24 h-24 object-contain"
+                className="w-40 h-40 object-contain rounded-2xl"
               />
               <div>
                 <h3 className="text-2xl font-bold text-foreground mb-3">
@@ -100,7 +104,7 @@ const MethodologySection = () => {
               <img
                 src={communicationIllustration}
                 alt="Ilustración de comunicación"
-                className="w-24 h-24 object-contain"
+                className="w-40 h-40 object-contain rounded-2xl"
               />
               <div>
                 <h3 className="text-2xl font-bold text-foreground mb-3">
