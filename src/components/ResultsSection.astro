@@ -1,0 +1,98 @@
+---
+const stats = [
+  {
+    icon: "users",
+    value: "100+",
+    label: "Estudiantes enseñados",
+  },
+  {
+    icon: "trending",
+    value: "95%",
+    label: "Mejoran sus notas",
+  },
+  {
+    icon: "award",
+    value: "4",
+    label: "Años de experiencia",
+  },
+  {
+    icon: "check",
+    value: "100%",
+    label: "Padres satisfechos",
+  },
+];
+
+const results = [
+  "Mejora en las calificaciones escolares desde las primeras semanas",
+  "Mayor confianza al resolver ejercicios y participar en clase",
+  "Desarrollo del pensamiento lógico y crítico",
+  "Hábitos de estudio efectivos que duran toda la vida",
+  "Comprensión profunda, no memorización superficial",
+  "Gusto por aprender matemáticas y comunicación",
+];
+
+const icons: Record<string, string> = {
+  users:
+    '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+  trending:
+    '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>',
+  award:
+    '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>',
+  check:
+    '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>',
+};
+
+const checkIcon =
+  '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>';
+---
+
+<section class="py-16 md:py-24 bg-background">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">
+        Resultados que verás en tu hijo
+      </h2>
+      <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+        Nuestro método está enfocado en resultados reales y duraderos.
+      </p>
+    </div>
+
+    <!-- Stats -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
+      {
+        stats.map((stat) => (
+          <div class="bg-card rounded-xl p-6 text-center border border-border">
+            <div
+              class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4 text-primary"
+              set:html={icons[stat.icon]}
+            />
+            <div class="text-3xl md:text-4xl font-bold text-primary mb-2">
+              {stat.value}
+            </div>
+            <div class="text-muted-foreground text-sm">{stat.label}</div>
+          </div>
+        ))
+      }
+    </div>
+
+    <!-- Results List -->
+    <div class="bg-card rounded-2xl p-8 md:p-12 border border-border">
+      <h3 class="text-2xl font-bold text-foreground mb-8 text-center">
+        Lo que lograrás con nuestras clases:
+      </h3>
+      <div class="grid sm:grid-cols-2 gap-4">
+        {
+          results.map((result) => (
+            <div class="flex items-start gap-3">
+              <div
+                class="w-6 h-6 text-primary flex-shrink-0 mt-0.5"
+                set:html={checkIcon}
+              />
+              <span class="text-foreground">{result}</span>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+</section>

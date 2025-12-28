@@ -1,0 +1,87 @@
+---
+import heroIllustration from "../assets/hero-illustration.png";
+---
+
+<section id="inicio" class="pt-24 pb-16 md:pt-32 md:pb-24 bg-background">
+  <div class="container mx-auto px-4">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div class="order-2 md:order-1">
+        <div
+          class="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium mb-6"
+        >
+          📚 Clases virtuales para primaria
+        </div>
+        <h1
+          class="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6"
+        >
+          Tu hijo aprende{" "}
+          <span class="text-primary">Matemáticas</span> y{" "}
+          <span class="text-primary">Comunicación</span> de forma divertida
+        </h1>
+        <p class="text-lg text-muted-foreground mb-8 max-w-lg">
+          Clases virtuales personalizadas para niños de 7 a 12 años.
+          Explicaciones claras, paso a paso, con ejemplos de la vida real. ¡Tu
+          hijo entenderá y disfrutará aprender!
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a
+            href="https://wa.me/51994237337?text=Hola,%20me%20interesa%20información%20sobre%20las%20clases%20de%20Academia%20M.O."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-8 py-3 text-lg font-medium rounded-md bg-primary hover:bg-primary/90 text-primary-foreground transition-colors"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              ><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg
+            >
+            Reserva tu clase gratis
+          </a>
+          <a
+            href="#metodologia"
+            class="inline-flex items-center justify-center gap-2 px-8 py-3 text-lg font-medium rounded-md border-2 border-primary text-primary hover:bg-primary/10 transition-colors"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              ><polygon points="6 3 20 12 6 21 6 3"></polygon></svg
+            >
+            Ver cómo funciona
+          </a>
+        </div>
+        <div class="mt-8 flex items-center gap-6 text-sm text-muted-foreground">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+            Clases en vivo por Zoom
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+            Material incluido
+          </div>
+        </div>
+      </div>
+      <div class="order-1 md:order-2">
+        <img
+          src={heroIllustration.src}
+          alt="Profesor enseñando matemáticas a niños de forma virtual"
+          class="w-full h-auto rounded-2xl shadow-xl"
+          loading="eager"
+        />
+      </div>
+    </div>
+  </div>
+</section>

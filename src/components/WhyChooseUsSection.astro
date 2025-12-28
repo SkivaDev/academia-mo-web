@@ -1,0 +1,112 @@
+---
+const benefits = [
+  {
+    icon: "heart",
+    title: "Enseñanza con paciencia",
+    description:
+      "Explicamos cada tema las veces que sean necesarias hasta que tu hijo lo entienda completamente.",
+  },
+  {
+    icon: "target",
+    title: "Aprendizaje significativo",
+    description:
+      "Usamos ejemplos de la vida real para que los conceptos tengan sentido y sean fáciles de recordar.",
+  },
+  {
+    icon: "users",
+    title: "Grupos pequeños",
+    description:
+      "Máximo 5 estudiantes por clase para garantizar atención personalizada a cada niño.",
+  },
+  {
+    icon: "file",
+    title: "Material incluido",
+    description:
+      "PDFs, ejercicios prácticos y evaluaciones para reforzar lo aprendido en casa.",
+  },
+  {
+    icon: "video",
+    title: "Clases grabadas",
+    description:
+      "Acceso a las grabaciones de cada clase para repasar cuando quieras.",
+  },
+  {
+    icon: "clock",
+    title: "Horarios flexibles",
+    description:
+      "Diferentes opciones de horarios que se adaptan a la rutina de tu familia.",
+  },
+];
+
+const icons: Record<string, string> = {
+  heart:
+    '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>',
+  target:
+    '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>',
+  users:
+    '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+  file: '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>',
+  video:
+    '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>',
+  clock:
+    '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>',
+};
+---
+
+<section id="por-que" class="py-16 md:py-24 bg-background">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">
+        ¿Por qué elegir Academia M.O.?
+      </h2>
+      <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+        4 años de experiencia enseñando a niños de primaria con un método que
+        realmente funciona.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {
+        benefits.map((benefit) => (
+          <div class="bg-card border border-border rounded-lg hover:border-primary/50 transition-all hover:shadow-lg group p-6">
+            <div
+              class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors text-primary"
+              set:html={icons[benefit.icon]}
+            />
+            <h3 class="text-xl font-semibold text-foreground mb-3">
+              {benefit.title}
+            </h3>
+            <p class="text-muted-foreground">{benefit.description}</p>
+          </div>
+        ))
+      }
+    </div>
+
+    <!-- Teacher Credentials -->
+    <div class="mt-16 bg-card rounded-2xl p-8 border border-border">
+      <div
+        class="flex flex-col md:flex-row items-center gap-6 text-center md:text-left"
+      >
+        <div
+          class="w-24 h-24 bg-primary/20 rounded-full flex items-center justify-center flex-shrink-0"
+        >
+          <span class="text-4xl">👨‍🏫</span>
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold text-foreground mb-2">
+            Lic. Mateo Ortiz Matamoros
+          </h3>
+          <p class="text-primary font-medium mb-2">
+            Bachiller y Licenciado en Educación Primaria
+          </p>
+          <p class="text-muted-foreground">
+            Con 4 años de experiencia en instituciones educativas privadas. Mi
+            método se enfoca en que cada niño entienda realmente, no solo
+            memorice. Soy paciente, didáctico y me aseguro de que cada
+            estudiante avance a su ritmo.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

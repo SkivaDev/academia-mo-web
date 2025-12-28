@@ -1,0 +1,138 @@
+---
+const plans = [
+  {
+    name: "Clase Individual",
+    description: "Ideal para probar nuestro método",
+    features: [
+      "1 hora de clase en vivo",
+      "Material PDF incluido",
+      "Ejercicios para practicar",
+      "Atención personalizada",
+    ],
+    cta: "Consultar precio",
+    popular: false,
+  },
+  {
+    name: "Paquete Mensual",
+    description: "Recomendado para mejores resultados",
+    features: [
+      "4 clases al mes (1 por semana)",
+      "Material PDF y ejercicios",
+      "Evaluación de progreso",
+      "Clases grabadas disponibles",
+      "Seguimiento personalizado",
+      "Acceso a grupo de WhatsApp",
+    ],
+    cta: "Consultar precio",
+    popular: true,
+  },
+  {
+    name: "Paquete Intensivo",
+    description: "Para nivelación rápida",
+    features: [
+      "8 clases al mes (2 por semana)",
+      "Todo el material incluido",
+      "Evaluaciones semanales",
+      "Clases grabadas disponibles",
+      "Seguimiento intensivo",
+      "Prioridad en horarios",
+    ],
+    cta: "Consultar precio",
+    popular: false,
+  },
+];
+
+const checkIcon =
+  '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>';
+const messageIcon =
+  '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>';
+const sparkleIcon =
+  '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>';
+---
+
+<section id="planes" class="py-16 md:py-24 bg-card">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">
+        Planes y modalidad
+      </h2>
+      <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+        Elige el plan que mejor se adapte a las necesidades de tu hijo. El
+        precio varía según el grado del estudiante.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      {
+        plans.map((plan) => (
+          <div
+            class={`relative border-2 rounded-lg bg-background ${plan.popular ? "border-primary shadow-lg scale-105" : "border-border"}`}
+          >
+            {plan.popular && (
+              <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                <div class="bg-primary text-primary-foreground px-4 py-1 rounded-full text-sm font-medium flex items-center gap-1">
+                  <span set:html={sparkleIcon} />
+                  Más popular
+                </div>
+              </div>
+            )}
+            <div class="text-center pb-4 pt-6 px-6">
+              <h3 class="text-xl font-bold text-foreground">{plan.name}</h3>
+              <p class="text-muted-foreground text-sm">{plan.description}</p>
+            </div>
+            <div class="px-6 pb-6">
+              <ul class="space-y-3 mb-6">
+                {plan.features.map((feature) => (
+                  <li class="flex items-start gap-2">
+                    <span
+                      class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"
+                      set:html={checkIcon}
+                    />
+                    <span class="text-foreground text-sm">{feature}</span>
+                  </li>
+                ))}
+              </ul>
+              <a
+                href={`https://wa.me/51994237337?text=Hola,%20me%20interesa%20el%20${encodeURIComponent(plan.name)}%20de%20Academia%20M.O.`}
+                target="_blank"
+                rel="noopener noreferrer"
+                class={`w-full inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md font-medium transition-colors ${
+                  plan.popular
+                    ? "bg-primary hover:bg-primary/90 text-primary-foreground"
+                    : "bg-secondary hover:bg-secondary/90 text-secondary-foreground"
+                }`}
+              >
+                <span set:html={messageIcon} />
+                {plan.cta}
+              </a>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+
+    <!-- Payment Info -->
+    <div class="mt-12 text-center">
+      <div
+        class="inline-flex items-center gap-4 bg-background rounded-full px-6 py-3 border border-border"
+      >
+        <span class="text-muted-foreground">Métodos de pago:</span>
+        <div class="flex items-center gap-2">
+          <span
+            class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium"
+          >
+            Yape
+          </span>
+          <span
+            class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium"
+          >
+            Transferencia
+          </span>
+        </div>
+      </div>
+      <p class="text-muted-foreground mt-4 text-sm">
+        💡 Pregunta por nuestras promociones especiales
+      </p>
+    </div>
+  </div>
+</section>
