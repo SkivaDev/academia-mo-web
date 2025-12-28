@@ -6,11 +6,11 @@ interface Props {
 
 const {
   title = "Academia M.O. | Clases Virtuales de Matemáticas y Comunicación para Primaria en Perú",
-  description = "Clases virtuales de Matemáticas y Comunicación para niños de primaria (7-12 años). Profesor con 4 años de experiencia. Clases personalizadas por Zoom. ¡Primera clase gratis!"
+  description = "Clases virtuales de Matemáticas y Comunicación para niños de primaria (7-12 años). Profesor con 4 años de experiencia. Clases personalizadas por Zoom. ¡Primera clase gratis!",
 } = Astro.props;
 
 const siteUrl = "https://academiamo.com";
-const ogImage = `${siteUrl}/og-image.png`;
+const ogImage = `${siteUrl}/og-image.jpeg`;
 ---
 
 <!doctype html>
@@ -19,76 +19,112 @@ const ogImage = `${siteUrl}/og-image.png`;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    
+    <link rel="apple-touch-icon" href="/og-image.jpeg" />
+
     <!-- SEO Meta Tags -->
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content="Lic. Mateo Ortiz Matamoros" />
-    <meta name="keywords" content="clases virtuales, matemáticas primaria, comunicación primaria, refuerzo escolar, Perú, clases online, profesor particular, Academia M.O." />
+    <meta
+      name="keywords"
+      content="clases virtuales, matemáticas primaria, comunicación primaria, refuerzo escolar, Perú, clases online, profesor particular, Academia M.O."
+    />
     <link rel="canonical" href={siteUrl} />
-    
-    <!-- Open Graph -->
-    <meta property="og:title" content="Academia M.O. | Clases Virtuales de Matemáticas y Comunicación" />
-    <meta property="og:description" content="Tu hijo aprende Matemáticas y Comunicación de forma divertida con clases virtuales personalizadas. Profesor con 4 años de experiencia." />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0088CC" />
+
+    <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+    <meta
+      property="og:title"
+      content="Academia M.O. | Clases Virtuales de Matemáticas y Comunicación"
+    />
+    <meta
+      property="og:description"
+      content="Tu hijo aprende Matemáticas y Comunicación de forma divertida con clases virtuales personalizadas. Profesor con 4 años de experiencia."
+    />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={siteUrl} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:secure_url" content={ogImage} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Academia M.O. - Clases virtuales de Matemáticas y Comunicación para niños de primaria"
+    />
     <meta property="og:locale" content="es_PE" />
     <meta property="og:site_name" content="Academia M.O." />
-    
+
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Academia M.O. | Clases Virtuales para Primaria" />
-    <meta name="twitter:description" content="Clases virtuales de Matemáticas y Comunicación para niños de 7-12 años. ¡Primera clase gratis!" />
+    <meta name="twitter:site" content="@academiamo" />
+    <meta name="twitter:creator" content="@academiamo" />
+    <meta
+      name="twitter:title"
+      content="Academia M.O. | Clases Virtuales para Primaria"
+    />
+    <meta
+      name="twitter:description"
+      content="Clases virtuales de Matemáticas y Comunicación para niños de 7-12 años. ¡Primera clase gratis!"
+    />
     <meta name="twitter:image" content={ogImage} />
-    
+    <meta
+      name="twitter:image:alt"
+      content="Academia M.O. - Clases virtuales para primaria"
+    />
+
     <!-- Schema.org JSON-LD -->
-    <script type="application/ld+json" set:html={JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "EducationalOrganization",
-      "name": "Academia M.O.",
-      "description": "Clases virtuales de Matemáticas y Comunicación para niños de primaria (7-12 años)",
-      "url": siteUrl,
-      "telephone": "+51994237337",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "PE"
-      },
-      "areaServed": {
-        "@type": "Country",
-        "name": "Perú"
-      },
-      "founder": {
-        "@type": "Person",
-        "name": "Lic. Mateo Ortiz Matamoros",
-        "jobTitle": "Licenciado en Educación Primaria"
-      },
-      "sameAs": [
-        "https://wa.me/51994237337"
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Clases virtuales",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Course",
-              "name": "Matemáticas para Primaria",
-              "description": "Clases virtuales de matemáticas para niños de 7 a 12 años"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Course",
-              "name": "Comunicación para Primaria",
-              "description": "Clases virtuales de comunicación y lenguaje para niños de 7 a 12 años"
-            }
-          }
-        ]
-      }
-    })} />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        name: "Academia M.O.",
+        description:
+          "Clases virtuales de Matemáticas y Comunicación para niños de primaria (7-12 años)",
+        url: siteUrl,
+        telephone: "+51994237337",
+        address: {
+          "@type": "PostalAddress",
+          addressCountry: "PE",
+        },
+        areaServed: {
+          "@type": "Country",
+          name: "Perú",
+        },
+        founder: {
+          "@type": "Person",
+          name: "Lic. Mateo Ortiz Matamoros",
+          jobTitle: "Licenciado en Educación Primaria",
+        },
+        sameAs: ["https://wa.me/51994237337"],
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "Clases virtuales",
+          itemListElement: [
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Course",
+                name: "Matemáticas para Primaria",
+                description:
+                  "Clases virtuales de matemáticas para niños de 7 a 12 años",
+              },
+            },
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Course",
+                name: "Comunicación para Primaria",
+                description:
+                  "Clases virtuales de comunicación y lenguaje para niños de 7 a 12 años",
+              },
+            },
+          ],
+        },
+      })}
+    />
   </head>
   <body>
     <slot />
