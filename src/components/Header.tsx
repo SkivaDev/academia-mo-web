@@ -13,12 +13,12 @@ const Header = () => {
   ];
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-[hsl(210_40%_98%/0.95)] backdrop-blur-sm border-b border-[hsl(212_26%_83%)]">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-[hsl(195_80%_94%/0.95)] backdrop-blur-sm border-b border-[hsl(189_50%_70%)]">
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <a
             href="#inicio"
-            className="text-2xl font-bold text-[hsl(200_98%_39%)]"
+            className="text-2xl font-bold text-[hsl(199_100%_36%)]"
           >
             Academia M.O.
           </a>
@@ -29,7 +29,7 @@ const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-[hsl(222_47%_11%/0.8)] hover:text-[hsl(200_98%_39%)] transition-colors font-medium"
+                className="text-[hsl(240_92%_19%/0.8)] hover:text-[hsl(199_100%_36%)] transition-colors font-medium"
               >
                 {link.label}
               </a>
@@ -38,7 +38,7 @@ const Header = () => {
               href="https://wa.me/51994237337"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-4 py-2 rounded-md font-medium bg-[hsl(200_98%_39%)] hover:bg-[hsl(200_98%_39%/0.9)] text-[hsl(204_100%_97%)] transition-colors"
+              className="inline-flex items-center justify-center px-4 py-2 rounded-md font-medium bg-[hsl(199_100%_36%)] hover:bg-[hsl(189_100%_42%)] text-white transition-colors"
             >
               Contáctanos
             </a>
@@ -46,7 +46,7 @@ const Header = () => {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden text-[hsl(222_47%_11%)]"
+            className="md:hidden text-[hsl(240_92%_19%)]"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label="Toggle menu"
           >
@@ -62,7 +62,7 @@ const Header = () => {
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsMenuOpen(false)}
-                className="text-[hsl(222_47%_11%/0.8)] hover:text-[hsl(200_98%_39%)] transition-colors font-medium text-left"
+                className="text-[hsl(240_92%_19%/0.8)] hover:text-[hsl(199_100%_36%)] transition-colors font-medium text-left"
               >
                 {link.label}
               </a>
@@ -71,7 +71,7 @@ const Header = () => {
               href="https://wa.me/51994237337"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-4 py-2 rounded-md font-medium bg-[hsl(200_98%_39%)] hover:bg-[hsl(200_98%_39%/0.9)] text-[hsl(204_100%_97%)] transition-colors w-full"
+              className="inline-flex items-center justify-center px-4 py-2 rounded-md font-medium bg-[hsl(199_100%_36%)] hover:bg-[hsl(189_100%_42%)] text-white transition-colors w-full"
             >
               Contáctanos
             </a>
